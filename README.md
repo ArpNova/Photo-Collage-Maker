@@ -1,0 +1,1 @@
+A modern, cross-platform Python application for creating photo collages with a sleek dark-themed UI.
