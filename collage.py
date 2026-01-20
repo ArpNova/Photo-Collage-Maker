@@ -14,7 +14,7 @@ class CollageMakerApp(ctk.CTk):
     def __init__(self):
         super().__init__()
 
-        self.title("Arpnova Collage Studio")
+        self.title("Collage Maker")
         self.geometry("1000x750")
         self.grid_columnconfigure(1, weight=1)
         self.grid_rowconfigure(0, weight=1)
@@ -27,7 +27,7 @@ class CollageMakerApp(ctk.CTk):
         self.sidebar.grid(row=0, column=0, sticky="nsew")
         self.sidebar.grid_rowconfigure(5, weight=1)
 
-        self.lbl_title = ctk.CTkLabel(self.sidebar, text="COLLAGE\nMASTER", font=ctk.CTkFont(family="Roboto", size=24, weight="bold"))
+        self.lbl_title = ctk.CTkLabel(self.sidebar, text="COLLAGE\nMAKER", font=ctk.CTkFont(family="Roboto", size=24, weight="bold"))
         self.lbl_title.grid(row=0, column=0, padx=20, pady=(30, 20))
 
         self.btn_add = ctk.CTkButton(self.sidebar, text="+ Add Images (Max 4)", command=self.select_images, height=40, font=ctk.CTkFont(size=13, weight="bold"))
